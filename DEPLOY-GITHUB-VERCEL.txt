@@ -1,0 +1,39 @@
+PADARIA SANTO ANTONIO - GITHUB + VERCEL
+
+ESTRUTURA CORRETA NA RAIZ DO REPOSITORIO:
+- app/
+- lib/
+- package.json
+- next.config.mjs
+- postcss.config.js
+- tailwind.config.js
+- supabase-schema.sql
+- supabase-update.sql
+- .gitignore
+- .env.example
+
+IMPORTANTE:
+1. NAO envie .env.local para o GitHub.
+2. Na Vercel, configure em Settings > Environment Variables:
+   NEXT_PUBLIC_SUPABASE_URL
+   NEXT_PUBLIC_SUPABASE_ANON_KEY
+3. A NEXT_PUBLIC_SUPABASE_ANON_KEY deve ser a chave PUBLICAVEL/PUBLISHABLE (sb_publishable_...), nunca sb_secret_.
+
+COMANDOS GIT (execute dentro desta pasta):
+
+git init
+git add .
+git commit -m "Padaria Santo Antonio - versao completa"
+git branch -M main
+git remote add origin https://github.com/theusth/padaria.git
+git push -u origin main --force
+
+Se o remote origin ja existir:
+git remote set-url origin https://github.com/theusth/padaria.git
+git push -u origin main --force
+
+Depois, na Vercel, importe/conecte o repositorio theusth/padaria.
+Framework Preset: Next.js
+Root Directory: deixe vazio (./)
+Build Command: next build (padrao)
+Output Directory: deixe padrao
